@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { Toaster } from 'sonner';
 import PageLoader from './components/PageLoader';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -24,6 +25,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
+      <Toaster richColors position="top-right" />
       <div className="min-h-screen bg-white text-[#02123B]">
         <PageLoader />
         <Navbar onOpenInquiry={handleOpenInquiry} />

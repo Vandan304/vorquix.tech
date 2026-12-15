@@ -10,6 +10,7 @@ import {
   User,
 } from 'lucide-react';
 import { parsePhoneNumberFromString } from 'libphonenumber-js';
+import { toast as sonnerToast } from 'sonner';
 
 const API_URL = import.meta.env.VITE_API_URL || 'https://vorquix-tech.onrender.com';
 
@@ -182,10 +183,12 @@ export default function ProjectInquiryModal({ isOpen, initialService, onClose })
     if (submitLockRef.current || isSubmitting) return;
 
     if (!validateAll()) {
+      const msg = 'Please fix the highlighted fields before submitting.';
       setToast({
         type: 'error',
-        message: 'Please fix the highlighted fields before submitting.',
+        message: msg,
       });
+      sonnerToast.error(msg);
       return;
     }
 
@@ -227,17 +230,22 @@ export default function ProjectInquiryModal({ isOpen, initialService, onClose })
         throw new Error(data.message || 'Unable to submit your inquiry. Please try again.');
       }
 
+      const successMsg = data.message || 'Thank you! Your inquiry has been received.';
       setForm(INITIAL_FORM);
       setErrors({});
       setToast({
         type: 'success',
-        message: data.message || 'Thank you! Your inquiry has been received.',
+        message: successMsg,
       });
+      sonnerToast.success(successMsg);
     } catch (err) {
+      const errMsg =
+        err.message || 'Network error. Please check your connection and try again.';
       setToast({
         type: 'error',
-        message: err.message || 'Network error. Please check your connection and try again.',
+        message: errMsg,
       });
+      sonnerToast.error(errMsg);
     } finally {
       setIsSubmitting(false);
       submitLockRef.current = false;
