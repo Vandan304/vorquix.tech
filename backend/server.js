@@ -24,8 +24,13 @@ app.use(helmet());
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow same-origin / server-to-server / curl without Origin header
-      if (!origin || allowedOrigins.includes(origin)) {
+      // Allow same-origin / server-to-server / curl without Origin header,
+      // configured CLIENT_URL origins, and Vercel deployment URLs
+      if (
+        !origin ||
+        allowedOrigins.includes(origin) ||
+        origin.endsWith('.vercel.app')
+      ) {
         return callback(null, true);
       }
       return callback(new Error('Not allowed by CORS'));
