@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { parsePhoneNumberFromString } from 'libphonenumber-js';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || 'https://vorquix-tech.onrender.com';
 
 const COUNTRIES = [
   { code: 'IN', dialCode: '+91', flag: '🇮🇳', name: 'India' },
