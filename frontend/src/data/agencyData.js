@@ -1,0 +1,241 @@
+import sampleCommerceImg from '../assets/work/sample-commerce.jpg';
+import sampleSaasImg from '../assets/work/sample-saas.jpg';
+import sampleBrandImg from '../assets/work/sample-brand.jpg';
+import sampleFintechImg from '../assets/work/sample-fintech.jpg';
+
+export const NAV_LINKS = [
+  { label: 'Home', href: '#home' },
+  { label: 'Services', href: '#services' },
+  { label: 'About', href: '#about' },
+  { label: 'Our Work', href: '#work' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const ABOUT_PILLARS = [
+  {
+    id: 'creative',
+    title: 'Creative Approach',
+    description:
+      'Purpose-led visual systems and original digital storytelling tailored to make brands unmistakable.',
+  },
+  {
+    id: 'technology',
+    title: 'Technology Driven',
+    description:
+      'Modern web architectures, clean engineering, and scalable software built for speed and longevity.',
+  },
+  {
+    id: 'growth',
+    title: 'Growth Focused',
+    description:
+      'Every interface, campaign, and search strategy is aligned around measurable business momentum.',
+  },
+];
+
+export const SERVICES = [
+  {
+    number: '01',
+    id: 'web-development',
+    title: 'Web Development',
+    iconName: 'Globe',
+    shortDescription:
+      'Business websites, e-commerce websites, landing pages and responsive web applications.',
+    deliverables: [
+      'Custom corporate & flagship websites',
+      'High-converting e-commerce storefronts',
+      'Campaign landing pages & interactive microsites',
+      'Responsive, accessible frontend engineering',
+    ],
+    accentGradient: 'from-[#0060FF]/14 via-[#0099FF]/8 to-transparent',
+  },
+  {
+    number: '02',
+    id: 'social-media-marketing',
+    title: 'Social Media Marketing',
+    iconName: 'Share2',
+    shortDescription:
+      'Social media management, content strategy and digital campaigns.',
+    deliverables: [
+      'Multi-platform editorial & content calendars',
+      'Creative visual direction & campaign assets',
+      'Audience engagement & community positioning',
+      'Paid social campaign structure & optimization',
+    ],
+    accentGradient: 'from-[#0099FF]/14 via-[#0060FF]/8 to-transparent',
+  },
+  {
+    number: '03',
+    id: 'digital-marketing-seo',
+    title: 'Digital Marketing & SEO',
+    iconName: 'TrendingUp',
+    shortDescription:
+      'Search engine optimization, online visibility and digital marketing strategies.',
+    deliverables: [
+      'Technical SEO audits & semantic site architecture',
+      'On-page optimization & search intent mapping',
+      'Full-funnel acquisition & conversion strategy',
+      'Analytics setup & transparent reporting frameworks',
+    ],
+    accentGradient: 'from-[#0046C7]/14 via-[#0060FF]/8 to-transparent',
+  },
+  {
+    number: '04',
+    id: 'software-development',
+    title: 'Software Development',
+    iconName: 'Code2',
+    shortDescription:
+      'Custom software, web applications and business automation.',
+    deliverables: [
+      'Tailored SaaS & internal operations portals',
+      'Workflow automation & system integrations',
+      'API architecture & scalable cloud foundations',
+      'Performance engineering & automated testing',
+    ],
+    accentGradient: 'from-[#0060FF]/14 via-[#00A8FF]/10 to-transparent',
+  },
+  {
+    number: '05',
+    id: 'ui-ux-branding',
+    title: 'UI/UX & Branding',
+    iconName: 'Layers',
+    shortDescription:
+      'User interface design, user experience and creative brand identity.',
+    deliverables: [
+      'Brand identity systems, marks & visual guidelines',
+      'User research, wireframing & interactive prototyping',
+      'Modular design systems & component libraries',
+      'Refined product interfaces for web and mobile',
+    ],
+    accentGradient: 'from-[#02123B]/10 via-[#0060FF]/10 to-transparent',
+  },
+];
+
+export const SAMPLE_PROJECTS = [
+  {
+    id: 'sample-commerce',
+    badge: 'Sample Project',
+    category: 'Web Development & UI/UX',
+    title: 'Minimalist Commerce Flagship',
+    description:
+      'Conceptual headless storefront pairing editorial product storytelling with a frictionless, high-speed checkout architecture.',
+    image: sampleCommerceImg,
+    imageAlt: 'Sample concept preview of a minimalist e-commerce web application',
+    scope: ['E-Commerce Architecture', 'UI/UX Design System', 'Performance Optimization'],
+    overview:
+      'This sample concept demonstrates how VORQIX approaches modern digital retail—balancing generous whitespace, tactile product framing, and responsive technical execution.',
+  },
+  {
+    id: 'sample-saas',
+    badge: 'Sample Project',
+    category: 'Software Development',
+    title: 'Unified Operations Workspace',
+    description:
+      'Sample enterprise SaaS dashboard engineered to simplify complex operational workflows into intuitive visual clarity.',
+    image: sampleSaasImg,
+    imageAlt: 'Sample concept preview of an enterprise SaaS analytics dashboard',
+    scope: ['Custom Web Application', 'Workflow Automation', 'Interface Architecture'],
+    overview:
+      'A conceptual software product illustrating VORQIX engineering standards: modular UI components, clear information hierarchy, and distraction-free daily usability.',
+  },
+  {
+    id: 'sample-brand',
+    badge: 'Sample Project',
+    category: 'Branding & Social Strategy',
+    title: 'Omni-Channel Brand Launch',
+    description:
+      'Sample digital identity and cross-platform social campaign system crafted for cohesive visual presence across devices.',
+    image: sampleBrandImg,
+    imageAlt: 'Sample concept preview of a multi-device brand and social campaign',
+    scope: ['Brand Identity', 'Content Direction', 'Social Campaign System'],
+    overview:
+      'An illustrative brand launch showcase uniting typographic discipline, digital art direction, and adaptable social media templates built for modern audiences.',
+  },
+  {
+    id: 'sample-fintech',
+    badge: 'Sample Project',
+    category: 'UI/UX & Digital Product',
+    title: 'Next-Gen Financial Experience',
+    description:
+      'Conceptual modular product design system focused on trust, clarity, and effortless digital account interactions.',
+    image: sampleFintechImg,
+    imageAlt: 'Sample concept preview of a fintech UI/UX design system',
+    scope: ['Product Design', 'Design Tokens', 'Interactive Prototyping'],
+    overview:
+      'A conceptual UI/UX exploration showcasing how crisp typography, disciplined color contrast, and subtle glassmorphism build immediate digital trust.',
+  },
+];
+
+export const PROCESS_STEPS = [
+  {
+    step: '01',
+    title: 'Discover',
+    description: 'Understand the business and requirements.',
+  },
+  {
+    step: '02',
+    title: 'Strategize',
+    description: 'Plan the right digital solution.',
+  },
+  {
+    step: '03',
+    title: 'Design',
+    description: 'Create the visual experience.',
+  },
+  {
+    step: '04',
+    title: 'Develop',
+    description: 'Build and test the solution.',
+  },
+  {
+    step: '05',
+    title: 'Launch',
+    description: 'Deploy and provide ongoing support.',
+  },
+];
+
+export const WHY_CHOOSE_FEATURES = [
+  {
+    id: 'creative-solutions',
+    iconName: 'Sparkles',
+    title: 'Creative Solutions',
+    description:
+      'Original design thinking and tailored brand experiences crafted to set your business apart in crowded digital markets.',
+  },
+  {
+    id: 'modern-technology',
+    iconName: 'Cpu',
+    title: 'Modern Technology',
+    description:
+      'Clean, maintainable codebases and contemporary frameworks engineered for speed, security, and effortless scalability.',
+  },
+  {
+    id: 'client-focused',
+    iconName: 'Compass',
+    title: 'Client-Focused Approach',
+    description:
+      'Transparent collaboration, structured milestones, and strategic decisions anchored directly to your business objectives.',
+  },
+  {
+    id: 'reliable-support',
+    iconName: 'ShieldCheck',
+    title: 'Reliable Support',
+    description:
+      'Dependable post-launch guidance, iterative refinements, and long-term partnership as your digital presence evolves.',
+  },
+];
+
+export const FOOTER_QUICK_LINKS = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Portfolio', href: '#work' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const FOOTER_SERVICES = [
+  { label: 'Web Development', href: '#services' },
+  { label: 'Digital Marketing', href: '#services' },
+  { label: 'SEO', href: '#services' },
+  { label: 'Software Development', href: '#services' },
+  { label: 'Social Media Marketing', href: '#services' },
+];

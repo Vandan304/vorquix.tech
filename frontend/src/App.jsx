@@ -1,0 +1,49 @@
+import React, { useState } from 'react';
+import { MotionConfig } from 'framer-motion';
+import PageLoader from './components/PageLoader';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import ExpertiseStrip from './components/ExpertiseStrip';
+import AboutSection from './components/AboutSection';
+import ServicesSection from './components/ServicesSection';
+import FeaturedWorkSection from './components/FeaturedWorkSection';
+import ProcessSection from './components/ProcessSection';
+import WhyChooseSection from './components/WhyChooseSection';
+import CTASection from './components/CTASection';
+import Footer from './components/Footer';
+import ProjectInquiryModal from './components/ProjectInquiryModal';
+
+export default function App() {
+  const [inquiryOpen, setInquiryOpen] = useState(false);
+  const [inquiryService, setInquiryService] = useState('');
+
+  const handleOpenInquiry = (serviceLabel = '') => {
+    setInquiryService(serviceLabel);
+    setInquiryOpen(true);
+  };
+
+  return (
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-white text-[#02123B]">
+        <PageLoader />
+        <Navbar onOpenInquiry={handleOpenInquiry} />
+        <main>
+          <Hero onOpenInquiry={handleOpenInquiry} />
+          <ExpertiseStrip />
+          <AboutSection onOpenInquiry={handleOpenInquiry} />
+          <ServicesSection onStartWithService={handleOpenInquiry} />
+          <FeaturedWorkSection onOpenInquiry={handleOpenInquiry} />
+          <ProcessSection />
+          <WhyChooseSection />
+          <CTASection onOpenInquiry={handleOpenInquiry} />
+        </main>
+        <Footer />
+        <ProjectInquiryModal
+          isOpen={inquiryOpen}
+          initialService={inquiryService}
+          onClose={() => setInquiryOpen(false)}
+        />
+      </div>
+    </MotionConfig>
+  );
+}
