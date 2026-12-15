@@ -52,6 +52,10 @@ export async function createContact(req, res, next) {
       privacyConsent: Boolean(privacyConsent),
     });
 
+    console.log(
+      `[DB] Contact inquiry stored: ${contact._id} (${contact.firstName} ${contact.lastName} - ${contact.service})`
+    );
+
     return res.status(201).json({
       success: true,
       message: 'Thank you! Your inquiry has been received by VORQIX.',
