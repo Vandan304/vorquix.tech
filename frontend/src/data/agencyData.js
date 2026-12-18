@@ -2,11 +2,13 @@ import sampleCommerceImg from '../assets/work/sample-commerce.jpg';
 import sampleSaasImg from '../assets/work/sample-saas.jpg';
 import sampleBrandImg from '../assets/work/sample-brand.jpg';
 import sampleFintechImg from '../assets/work/sample-fintech.jpg';
+import jobPortalImg from '../assets/work/job-portal.jpg';
+import netflixCloneImg from '../assets/work/netflix-clone.jpg';
 
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
   { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
   { label: 'Our Work', href: '#work' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -112,56 +114,69 @@ export const SERVICES = [
 
 export const SAMPLE_PROJECTS = [
   {
-    id: 'sample-commerce',
-    badge: 'Sample Project',
-    category: 'Web Development & UI/UX',
-    title: 'Minimalist Commerce Flagship',
+    id: 'ai-expense-tracker',
+    badge: 'MEAN Stack',
+    category: 'AI & FinTech Application',
+    title: 'AI Expense Tracker',
     description:
-      'Conceptual headless storefront pairing editorial product storytelling with a frictionless, high-speed checkout architecture.',
-    image: sampleCommerceImg,
-    imageAlt: 'Sample concept preview of a minimalist e-commerce web application',
-    scope: ['E-Commerce Architecture', 'UI/UX Design System', 'Performance Optimization'],
-    overview:
-      'This sample concept demonstrates how VORQIX approaches modern digital retail—balancing generous whitespace, tactile product framing, and responsive technical execution.',
-  },
-  {
-    id: 'sample-saas',
-    badge: 'Sample Project',
-    category: 'Software Development',
-    title: 'Unified Operations Workspace',
-    description:
-      'Sample enterprise SaaS dashboard engineered to simplify complex operational workflows into intuitive visual clarity.',
-    image: sampleSaasImg,
-    imageAlt: 'Sample concept preview of an enterprise SaaS analytics dashboard',
-    scope: ['Custom Web Application', 'Workflow Automation', 'Interface Architecture'],
-    overview:
-      'A conceptual software product illustrating VORQIX engineering standards: modular UI components, clear information hierarchy, and distraction-free daily usability.',
-  },
-  {
-    id: 'sample-brand',
-    badge: 'Sample Project',
-    category: 'Branding & Social Strategy',
-    title: 'Omni-Channel Brand Launch',
-    description:
-      'Sample digital identity and cross-platform social campaign system crafted for cohesive visual presence across devices.',
-    image: sampleBrandImg,
-    imageAlt: 'Sample concept preview of a multi-device brand and social campaign',
-    scope: ['Brand Identity', 'Content Direction', 'Social Campaign System'],
-    overview:
-      'An illustrative brand launch showcase uniting typographic discipline, digital art direction, and adaptable social media templates built for modern audiences.',
-  },
-  {
-    id: 'sample-fintech',
-    badge: 'Sample Project',
-    category: 'UI/UX & Digital Product',
-    title: 'Next-Gen Financial Experience',
-    description:
-      'Conceptual modular product design system focused on trust, clarity, and effortless digital account interactions.',
+      'Intelligent personal and business expense tracking platform built on the MEAN stack with automated categorization and spending insights.',
     image: sampleFintechImg,
-    imageAlt: 'Sample concept preview of a fintech UI/UX design system',
-    scope: ['Product Design', 'Design Tokens', 'Interactive Prototyping'],
+    imageAlt: 'AI Expense Tracker MEAN stack application preview',
+    scope: ['MongoDB', 'Express.js', 'Angular', 'Node.js'],
     overview:
-      'A conceptual UI/UX exploration showcasing how crisp typography, disciplined color contrast, and subtle glassmorphism build immediate digital trust.',
+      'Built with MongoDB, Express, Angular, and Node.js, this AI-powered expense tracker automatically categorizes transactions, forecasts monthly budgets, and surfaces actionable financial insights.',
+  },
+  {
+    id: 'ai-interview-platform',
+    badge: 'MEAN Stack',
+    category: 'AI & Recruitment Tech',
+    title: 'AI Interview Platform',
+    description:
+      'Automated technical and behavioral interview simulator built on the MEAN stack with real-time AI evaluation and feedback.',
+    image: sampleSaasImg,
+    imageAlt: 'AI Interview Platform MEAN stack application preview',
+    scope: ['MongoDB', 'Express.js', 'Angular', 'Node.js'],
+    overview:
+      'Engineered on the MEAN stack, this platform conducts adaptive AI-driven interviews, evaluates candidate responses, and generates structured readiness reports.',
+  },
+  {
+    id: 'job-portal-mern',
+    badge: 'MERN Stack',
+    category: 'Full-Stack Web Platform',
+    title: 'Job Portal',
+    description:
+      'Career discovery platform where people can easily find their ideal job, filter openings by role or location, and apply seamlessly.',
+    image: jobPortalImg,
+    imageAlt: 'Job Portal MERN stack application preview',
+    scope: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    overview:
+      'Developed with MongoDB, Express, React, and Node.js, helping job seekers find their next role effortlessly with smart search, resume uploads, and real-time application tracking.',
+  },
+  {
+    id: 'internship-management-portal',
+    badge: 'MERN Stack',
+    category: 'Education & Operations',
+    title: 'Internship Management Portal',
+    description:
+      'Centralized MERN stack portal for managing internship cohorts, mentor assignments, task submissions, and performance reviews.',
+    image: sampleBrandImg,
+    imageAlt: 'Internship Management Portal MERN stack application preview',
+    scope: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    overview:
+      'A full-stack MERN application streamlining the entire internship lifecycle—from onboarding and weekly progress tracking to mentor feedback and completion certificates.',
+  },
+  {
+    id: 'netflix-clone-python',
+    badge: 'In Progress',
+    category: 'Python & Streaming UI',
+    title: 'Netflix Clone',
+    description:
+      'Faithful Netflix-style streaming website powered by Python where users experience the exact look, browse rows, and watch previews just like Netflix.',
+    image: netflixCloneImg,
+    imageAlt: 'Netflix Clone Python application preview',
+    scope: ['Python', 'Streaming UI', 'Still Working'],
+    overview:
+      'Currently in active development using Python, delivering a true-to-life Netflix browsing experience with hero trailers, categorized rows, user profiles, and watchlists.',
   },
 ];
 

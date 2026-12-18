@@ -10,6 +10,7 @@ export const SERVICE_OPTIONS = [
   'SEO',
   'Custom Software Development',
   'UI/UX Design',
+  'Branding & Graphic Design',
   'Branding and Graphic Design',
   'Other Services',
 ];
@@ -20,14 +21,14 @@ const contactSchema = new mongoose.Schema(
       type: String,
       required: [true, 'First name is required'],
       trim: true,
-      minlength: [1, 'First name cannot be empty'],
+      minlength: [2, 'First name must be at least 2 characters'],
       maxlength: [80, 'First name cannot exceed 80 characters'],
     },
     lastName: {
       type: String,
       required: [true, 'Last name is required'],
       trim: true,
-      minlength: [1, 'Last name cannot be empty'],
+      minlength: [2, 'Last name must be at least 2 characters'],
       maxlength: [80, 'Last name cannot exceed 80 characters'],
     },
     email: {
@@ -119,6 +120,32 @@ const contactSchema = new mongoose.Schema(
     source: {
       type: String,
       default: 'website-contact-page',
+      trim: true,
+    },
+    referenceId: {
+      type: String,
+      required: true,
+      unique: true,
+      trim: true,
+    },
+    adminEmailStatus: {
+      type: String,
+      enum: ['pending', 'sent', 'failed'],
+      default: 'pending',
+    },
+    customerEmailStatus: {
+      type: String,
+      enum: ['pending', 'sent', 'failed'],
+      default: 'pending',
+    },
+    adminEmailError: {
+      type: String,
+      default: '',
+      trim: true,
+    },
+    customerEmailError: {
+      type: String,
+      default: '',
       trim: true,
     },
   },

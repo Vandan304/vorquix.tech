@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
+import { Mail, ArrowUpRight } from 'lucide-react';
 import VorquixLogo from './VorquixLogo';
 import { FOOTER_QUICK_LINKS, FOOTER_SERVICES } from '../data/agencyData';
 
@@ -89,7 +89,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Placeholders */}
+          {/* Contact */}
           <div className="lg:col-span-3">
             <h3 className="font-display text-xs font-bold tracking-[0.18em] text-[#02123B] uppercase">
               Contact
@@ -97,15 +97,12 @@ export default function Footer() {
             <ul className="mt-5 space-y-3.5 text-sm text-[#52607A]">
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#0060FF]" />
-                <span>[Email Address Placeholder]</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#0060FF]" />
-                <span>[Phone Number Placeholder]</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0060FF]" />
-                <span>[Studio Location Placeholder]</span>
+                <a
+                  href="mailto:vorqix.tech@gmail.com"
+                  className="transition-colors hover:text-[#0060FF]"
+                >
+                  vorqix.tech@gmail.com
+                </a>
               </li>
             </ul>
           </div>

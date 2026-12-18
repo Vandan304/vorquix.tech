@@ -9,15 +9,15 @@ export const contactValidationRules = [
     .customSanitizer(stripTags)
     .notEmpty()
     .withMessage('First name is required')
-    .isLength({ min: 1, max: 80 })
-    .withMessage('First name must be between 1 and 80 characters'),
+    .isLength({ min: 2, max: 80 })
+    .withMessage('First name must be between 2 and 80 characters'),
 
   body('lastName')
     .customSanitizer(stripTags)
     .notEmpty()
     .withMessage('Last name is required')
-    .isLength({ min: 1, max: 80 })
-    .withMessage('Last name must be between 1 and 80 characters'),
+    .isLength({ min: 2, max: 80 })
+    .withMessage('Last name must be between 2 and 80 characters'),
 
   body('email')
     .trim()
